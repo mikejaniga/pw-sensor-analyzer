@@ -100,7 +100,7 @@ class SensorAnalyzer:
         for date_str, df in data_by_date.items():
             # Calculate success threshold for the day
             threshold = self._calculate_threshold(df)
-            
+
             # Index once for the day to speed up lookup
             day_df_indexed = df.set_index("name")
             daily_results = [
